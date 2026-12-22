@@ -1,0 +1,6 @@
+DocuMind Corp — Employee & Engineering Handbook
+
+1. Paid Time Off (PTO): Full-time employees receive 20 days of paid time off per calendar year, plus 10 public holidays.
+2. Remote Work: Engineers may work remotely up to 3 days per week and receive a $500 home-office setup stipend.
+3. On-Call Rotation: Production AI services are supported by a weekly rotating on-call schedule with a 15-minute incident response SLA.
+4. Learning Budget: Every engineer receives $1,500 annually for cloud certifications such as Azure Data Engineer (DP-203) and Azure AI Engineer (AI-102).
